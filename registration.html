@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ลงทะเบียน</title>
+</head>
+<body>
+
+    <h1>ลงทะเบียนเข้าร่วมอบรม</h1>
+
+    <form>
+        <label for="fullName">ชื่อ-นามสกุล:</label><br>
+        <input type="text" id="fullName" name="fullName"><br><br>
+
+        <label for="email">อีเมล:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="phone">เบอร์โทรศัพท์:</label><br>
+        <input type="tel" id="phone" name="phone"><br><br>
+
+        <label for="status">สถานะ/สังกัด:</label><br>
+        <select id="status" name="status">
+            <option value="teacher">ครู/อาจารย์</option>
+            <option value="staff">บุคลากรทางการศึกษา</option>
+            <option value="student">นักศึกษา</option>
+        </select><br><br>
+
+        <label for="expectation">สิ่งที่คาดหวังจากการอบรม:</label><br>
+        <textarea id="expectation" name="expectation" rows="4" cols="50"></textarea><br><br>
+
+        <button type="submit">ลงทะเบียน</button>
+    </form>
+
+    <nav>
+        <a href="index.html">หน้าหลัก</a> |
+        <a href="schedule.html">กำหนดการ</a> |
+        <a href="registration.html">ลงทะเบียน</a> |
+        <a href="payment.html">แจ้งชำระเงิน</a> |
+        <a href="contact.html">ติดต่อ</a>
+    </nav>
+
+</body>
+</html>

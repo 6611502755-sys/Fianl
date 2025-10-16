@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อ</title>
+</head>
+<body>
+
+    <h1>ติดต่อสอบถาม</h1>
+
+    <h2>ข้อมูลผู้ประสานงาน</h2>
+    <p><strong>ชื่อ:</strong> คุณสมศรี ใจดี</p>
+    <p><strong>เบอร์โทรศัพท์:</strong> 081-234-5678</p>
+    <p><strong>อีเมล:</strong> contact@example.com</p>
+
+    <hr>
+    
+    <h3>เวลาปัจจุบัน</h3>
+    <p id="current-time"></p>
+
+    <nav>
+        <a href="index.html">หน้าหลัก</a> |
+        <a href="schedule.html">กำหนดการ</a> |
+        <a href="registration.html">ลงทะเบียน</a> |
+        <a href="payment.html">แจ้งชำระเงิน</a> |
+        <a href="contact.html">ติดต่อ</a>
+    </nav>
+
+    <script>
+        const timeElement = document.getElementById('current-time');
+        
+        const now = new Date();
+        
+        const formattedTime = now.toLocaleString('th-TH', {
+            dateStyle: 'long',
+            timeStyle: 'medium'
+        });
+
+        timeElement.textContent = formattedTime;
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แจ้งชำระเงิน</title>
+</head>
+<body>
+
+    <h1>แจ้งการชำระเงินและแนบสลิป</h1>
+
+    <form>
+        <label for="amount">ยอดเงิน (บาท):</label><br>
+        <input type="number" id="amount" name="amount"><br><br>
+
+        <label for="transferDateTime">วัน/เวลาที่โอน:</label><br>
+        <input type="datetime-local" id="transferDateTime" name="transferDateTime"><br><br>
+
+        <label for="slip">แนบสลิป:</label><br>
+        <input type="file" id="slip" name="slip"><br><br>
+
+        <button type="button" id="paymentBtn" onclick="validatePayment()">ยืนยันการแจ้งชำระเงิน</button>
+    </form>
+    
+    <nav>
+        <a href="index.html">หน้าหลัก</a> |
+        <a href="schedule.html">กำหนดการ</a> |
+        <a href="registration.html">ลงทะเบียน</a> |
+        <a href="payment.html">แจ้งชำระเงิน</a> |
+        <a href="contact.html">ติดต่อ</a>
+    </nav>
+
+    <script>
+        function validatePayment() {
+            const amountInput = document.getElementById('amount');
+            const paymentButton = document.getElementById('paymentBtn');
+
+            if (amountInput.value) { 
+                alert("แจ้งชำระเงินสำเร็จ! เจ้าหน้าที่จะตรวจสอบภายใน 24 ชม.");
+                paymentButton.textContent = "แจ้งชำระแล้ว"; 
+            } else {
+                alert("กรุณาระบุยอดเงินที่โอน");
+            }
+        }
+    </script>
+
+</body>
+</html>
